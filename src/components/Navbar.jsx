@@ -68,15 +68,7 @@ const Navbar = () => {
                   {item.name}
                 </button>
               ))}
-              <Link
-                to="/admin"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block px-3 py-2 text-base font-medium text-primary-gold border border-primary-gold rounded-lg mt-2 text-center hover:bg-primary-gold hover:text-primary-black transition-all duration-200"
-                onClick={() => setIsOpen(false)}
-              >
-                Admin Login
-              </Link>
+             
             </div>
           </div>
         )}
